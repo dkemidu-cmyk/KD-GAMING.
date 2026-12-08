@@ -1,0 +1,1067 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KD GAMING — Enter the World of Gaming</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#630ED4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7C3AED',
+        'light-on-primary-container': '#EDE0FF',
+        'light-secondary': '#00677E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#00D2FD',
+        'light-on-secondary-container': '#005669',
+        'light-tertiary': '#A1002C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CE003B',
+        'light-on-tertiary-container': '#FFDEDE',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#191B26',
+        'light-surface': '#FBF8FF',
+        'light-surface-dim': '#D8D9E8',
+        'light-surface-bright': '#FBF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#ECEDFC',
+        'light-surface-container-high': '#E7E7F6',
+        'light-surface-container-highest': '#E1E1F1',
+        'light-on-surface': '#191B26',
+        'light-surface-variant': '#E9DEF4',
+        'light-on-surface-variant': '#4A4455',
+        'light-outline': '#7B7487',
+        'light-outline-variant': '#CCC3D8',
+        'light-inverse-surface': '#2E303B',
+        'light-inverse-on-surface': '#EFEFFF',
+        'light-inverse-primary': '#D2BBFF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#D2BBFF',
+        'dark-on-primary': '#3F008E',
+        'dark-primary-container': '#7C3AED',
+        'dark-on-primary-container': '#EDE0FF',
+        'dark-secondary': '#A2E7FF',
+        'dark-on-secondary': '#003642',
+        'dark-secondary-container': '#00D2FD',
+        'dark-on-secondary-container': '#005669',
+        'dark-tertiary': '#FFB3B5',
+        'dark-on-tertiary': '#680019',
+        'dark-tertiary-container': '#CE003B',
+        'dark-on-tertiary-container': '#FFDEDE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131D',
+        'dark-on-background': '#E1E1F1',
+        'dark-surface': '#11131D',
+        'dark-surface-dim': '#11131D',
+        'dark-surface-bright': '#373944',
+        'dark-surface-container-lowest': '#0B0E18',
+        'dark-surface-container-low': '#191B26',
+        'dark-surface-container': '#1D1F2A',
+        'dark-surface-container-high': '#272935',
+        'dark-surface-container-highest': '#323440',
+        'dark-on-surface': '#E1E1F1',
+        'dark-surface-variant': '#4A4455',
+        'dark-on-surface-variant': '#CCC3D8',
+        'dark-outline': '#958DA1',
+        'dark-outline-variant': '#4A4455',
+        'dark-inverse-surface': '#E1E1F1',
+        'dark-inverse-on-surface': '#2E303B',
+        'dark-inverse-primary': '#732EE4',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;family=Sora:wght@600;700;800&amp;family=Ubuntu:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    .kd-glow-primary:hover {
+      box-shadow: 0 0 24px -4px rgba(124, 58, 237, 0.45);
+    }
+    .kd-glow-secondary:hover {
+      box-shadow: 0 0 24px -4px rgba(0, 210, 253, 0.35);
+    }
+  </style>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+
+  <div id="app-root" class="min-h-[1024px] flex flex-col bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY GLASSMORPHISM NAVIGATION -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container/85 dark:bg-dark-surface-container/85 backdrop-blur-md">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary-container rounded">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 6L10 12L4 18M12 6H20L15 12L20 18H12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">KD GAMING</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-headline text-label-lg text-light-primary dark:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#popular-games" class="font-headline text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Popular Games</a>
+          <a href="#pc-games" class="font-headline text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">PC Games</a>
+          <a href="#mobile-games" class="font-headline text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Mobile Games</a>
+          <a href="#news" class="font-headline text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">News</a>
+          <a href="#about-us" class="font-headline text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About Us</a>
+        </nav>
+
+        <!-- Search & Mobile Trigger -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: searchbar-standard -->
+          <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative hidden sm:flex items-center w-64 md:w-72 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant focus-within:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <input id="game-search-input" type="search" aria-label="Search games" placeholder="Search games, genres..." class="w-full bg-transparent border-0 px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-0">
+            <button type="submit" aria-label="Submit search" class="px-gutter-sm py-gutter-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-dark-secondary-container">
+              <span class="material-symbols-outlined text-title-lg">search</span>
+            </button>
+          </form>
+
+          <!-- COMPONENT: button-icon (Mobile Menu) -->
+          <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface">
+            <span class="material-symbols-outlined text-title-lg">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- HERO SECTION -->
+      <section id="home" class="relative overflow-hidden border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqIAk-MlwlCp2y-Oo9U2xLhiu3ja5D0b7sTmy5sKK_q_00iuQzMSAteK3TKFAUiHjUEPg-yR5Yb930BxSyFUHljfiRPdJUQM38wEkrs4triAyTkO4-bsPP6UdyBkbvTyc4VhZJ8dbwrVlrUgCGNcbeRJar9pvRuhfjat8RvmNgXtbIFeKvfGZ-jaktpRsPkVike1zTDHNwFGI7LTLtxOUqbnPBBqtpzrM1PTEDEP5gcf4B1JDBay67v__r" alt="Futuristic KD GAMING neon arena" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-surface-container-lowest via-dark-surface-container-lowest/85 to-dark-surface-container-lowest/45"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest via-transparent to-transparent"></div>
+
+        <div class="relative z-10 max-w-[1360px] mx-auto px-gutter-md md:px-page-margin py-section md:py-28">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-error -->
+              <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container dark:bg-dark-tertiary-container text-light-on-tertiary-container dark:text-dark-on-tertiary-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">GLOBAL PORTAL</span>
+              </span>
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">PC • MOBILE • PS5 • XBOX</span>
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              ENTER THE WORLD OF GAMING
+            </h1>
+
+            <p class="font-headline text-headline-md text-dark-secondary text-pretty" data-design-text-token="headline-md">
+              Discover. Explore. Play.
+            </p>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Your international command center for top-rated PC, Mobile, PlayStation, and Xbox titles—complete with verified ratings, hardware specs, and breaking industry dispatches.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#popular-games" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="kd-glow-primary inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-headline text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">sports_esports</span>
+                <span data-design-text-token="label-lg">EXPLORE GAMES</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#pc-games" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded border border-dark-outline-variant bg-dark-surface-container/80 backdrop-blur-md text-dark-on-surface font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:border-dark-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary-container">
+                <span data-design-text-token="label-lg">PC Spotlight</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORIES FILTER STRIP -->
+      <section id="categories" class="max-w-[1360px] w-full mx-auto px-gutter-md md:px-page-margin pt-section pb-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Browse by Category</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Filter the catalog by genre or clear to view all trending releases.</p>
+          </div>
+          <span id="results-counter" class="font-label text-label-sm text-light-secondary dark:text-dark-secondary tabular-nums" data-design-text-token="label-sm">Showing 12 Games</span>
+        </div>
+
+        <div id="category-pills" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Game categories">
+          <button type="button" data-category="All" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-dark-primary bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-headline text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">All</span>
+          </button>
+          <button type="button" data-category="Action" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Action</span>
+          </button>
+          <button type="button" data-category="Adventure" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Adventure</span>
+          </button>
+          <button type="button" data-category="Racing" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Racing</span>
+          </button>
+          <button type="button" data-category="Shooting" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Shooting</span>
+          </button>
+          <button type="button" data-category="Sports" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Sports</span>
+          </button>
+          <button type="button" data-category="Battle Royale" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Battle Royale</span>
+          </button>
+          <button type="button" data-category="Horror" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Horror</span>
+          </button>
+          <button type="button" data-category="Open World" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Open World</span>
+          </button>
+          <button type="button" data-category="RPG" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">RPG</span>
+          </button>
+          <button type="button" data-category="Strategy" class="category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Strategy</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- TRENDING GAMES SECTION -->
+      <section id="popular-games" class="max-w-[1360px] w-full mx-auto px-gutter-md md:px-page-margin pb-section">
+        <div class="flex items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="display-md">Trending Games</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Select any title to inspect release info, platforms, and PC system requirements.</p>
+          </div>
+        </div>
+
+        <div id="trending-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Cards populated cleanly below and synced with Game Details modal -->
+        </div>
+
+        <div id="empty-search-state" class="hidden rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-xl text-center">
+          <p class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface mb-gutter-sm" data-design-text-token="title-lg">No matching titles found</p>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-md" data-design-text-token="body-md">Try clearing your search filter or choosing another category.</p>
+          <button id="reset-filters-btn" type="button" class="px-gutter-lg py-gutter-sm rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-headline text-label-lg">
+            <span data-design-text-token="label-lg">Reset Filters</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- PC GAMES CINEMATIC BANNERS -->
+      <section id="pc-games" class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-y border-light-outline-variant dark:border-dark-outline-variant py-section">
+        <div class="max-w-[1360px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="display-md">PC Games Spotlight</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Flagship PC experiences built for high refresh rates, ray tracing, and competitive precision.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- PC Banner 1: Cyberpunk 2077 -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="kd-glow-primary relative rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container overflow-hidden flex flex-col justify-end min-h-[340px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCAMxMwMkEDMQsU5fINaWNM5-X5O4kwglkHYRpXwO-M-HeM22bJtx2hLGiVu3Kyrz3s5stkNKJl5ayBmw63A6AJGG2wk1rJN8LSDEfb9sWeHmoRzW3oUQN7DRZGGdU-64mg93PLlje_47rtuSruFWgKKHwFA5rRNFpK0kQ2tBWCabzLehuWRSP6dtYYP3M6NxMDg-POSEQMw2J8RW-M_x3oVDvlFj8g6m70XZM2HufHRitE4zZmsEU9bqcaZk" alt="Cyberpunk 2077 PC Banner" class="absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest via-dark-surface-container-lowest/75 to-transparent"></div>
+              <div class="relative z-10 p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">RPG • Open World</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">PC • Steam / Epic / GOG</span>
+                </div>
+                <header>
+                  <h3 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Cyberpunk 2077: Phantom Liberty</h3>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                  Experience Night City with full path tracing, DLSS 3.5 ray reconstruction, and high-stakes cybernetic espionage.
+                </p>
+                <footer class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">RTX 3080 Recommended</span>
+                  <button type="button" onclick="openGameModal(&#39;cyberpunk-2077&#39;)" class="px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container font-headline text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                    <span data-design-text-token="label-lg">View PC Specs</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+
+            <!-- PC Banner 2: Valorant -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="kd-glow-secondary relative rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container overflow-hidden flex flex-col justify-end min-h-[340px]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrARxiLqyYwEe31dnZugA-FysBpsXKoGNHerHV5bHqZ5VGu-9CfIJdhQ1I_P86jS7NBSBx6QvtQtwPLbywuTjc7KU0YXoldNCwj8vRYMvmxtVJnezrjNbFuyPpZNSiZj1fJnaiI0eatMaHPKEP7FYpuqiMNGhoELcmkv_pq6qHuG1UmMPmJQoe98SOQmiq8juZoJzCFWziszn5UunDl61wDYevGL78cSna2r4WxzI99P1TuAvWs8PE4YwDS2-g" alt="Valorant PC Banner" class="absolute inset-0 w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container-lowest via-dark-surface-container-lowest/75 to-transparent"></div>
+              <div class="relative z-10 p-gutter-xl flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-tertiary-container text-dark-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">Shooting • Competitive</span>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">PC • Riot Client / PS5 / Xbox</span>
+                </div>
+                <header>
+                  <h3 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Valorant Champions Tour</h3>
+                </header>
+                <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                  128-tick dedicated servers, razor-sharp 5v5 tactical gunplay, and global agent abilities built for 240Hz+ monitors.
+                </p>
+                <footer class="flex items-center justify-between gap-gutter-md pt-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">240+ FPS Ready</span>
+                  <button type="button" onclick="openGameModal(&#39;valorant&#39;)" class="px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container font-headline text-label-lg hover:opacity-90 transition-opacity duration-state-change">
+                    <span data-design-text-token="label-lg">View PC Specs</span>
+                  </button>
+                </footer>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE GAMES SECTION -->
+      <section id="mobile-games" class="max-w-[1360px] w-full mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="display-md">Mobile Games</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Top-rated pocket blockbusters engineered for Android and iOS devices.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Mobile Card 1: Free Fire -->
+          <article onclick="openGameModal(&#39;free-fire&#39;)" role="button" tabindex="0" class="kd-glow-primary cursor-pointer rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low/80 backdrop-blur-md p-gutter-md flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative h-36 rounded overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjISg43IkMP_w-xCpCULn1U6Zh55mFmyavGQAhu6NEdMTCHRxFjb3S1jGdAoH-faNyhPpkxbIXPajlW9eKZdUL3mOaH9Wi0GkalNtZ6UmM2yZkaDbZEH7LDXE-LCTDOEDlEab8zUt4KfAvhLE_bFSvRJ1DRV5afycBmPAGbqNVcUF3iPzspYtyrWpkuDmMi8JJxcx58RF3l7JOMuh4HxqxKsedlWuCB2qK3HQeIdaypRQAy6xig8Bf" alt="Free Fire Mobile" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-12 h-12 rounded-md overflow-hidden border border-dark-outline-variant shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjISg43IkMP_w-xCpCULn1U6Zh55mFmyavGQAhu6NEdMTCHRxFjb3S1jGdAoH-faNyhPpkxbIXPajlW9eKZdUL3mOaH9Wi0GkalNtZ6UmM2yZkaDbZEH7LDXE-LCTDOEDlEab8zUt4KfAvhLE_bFSvRJ1DRV5afycBmPAGbqNVcUF3iPzspYtyrWpkuDmMi8JJxcx58RF3l7JOMuh4HxqxKsedlWuCB2qK3HQeIdaypRQAy6xig8Bf" alt="Free Fire Icon" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Free Fire</h3>
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">8.6 / 10 • Battle Royale</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Fast-paced 10-minute 50-player survival shooter built for instant mobile squad action.</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-secondary font-label text-label-sm" data-design-text-token="label-sm">Android</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-primary font-label text-label-sm" data-design-text-token="label-sm">iOS</span>
+            </div>
+          </article>
+
+          <!-- Mobile Card 2: Genshin Impact -->
+          <article onclick="openGameModal(&#39;genshin-impact&#39;)" role="button" tabindex="0" class="kd-glow-primary cursor-pointer rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low/80 backdrop-blur-md p-gutter-md flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative h-36 rounded overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW6ZkfMnO5NDSv_dP5G24_zcvCXmS-gGSCq5Ul_B2GBGpm8nqJIF0nRcxrlEsyFHvB2UJuSeTFSF6D4r54OP3gwBlKlcZ_Hg8dSN3UPL2rcyj8fyz-giiL4GyIdASzUxW-01_PCxz8dioENTQeSYOiCdOQGBN58rjUUYUN2C3HqiFSM3HDzOpdvNzEyc9TUJC_3z6krQKbTCF05TkJFRM72uK7AHEeEe1HgeIsclglhqeRJM6s" alt="Genshin Impact Mobile" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-12 h-12 rounded-md overflow-hidden border border-dark-outline-variant shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW6ZkfMnO5NDSv_dP5G24_zcvCXmS-gGSCq5Ul_B2GBGpm8nqJIF0nRcxrlEsyFHvB2UJuSeTFSF6D4r54OP3gwBlKlcZ_Hg8dSN3UPL2rcyj8fyz-giiL4GyIdASzUxW-01_PCxz8dioENTQeSYOiCdOQGBN58rjUUYUN2C3HqiFSM3HDzOpdvNzEyc9TUJC_3z6krQKbTCF05TkJFRM72uK7AHEeEe1HgeIsclglhqeRJM6s" alt="Genshin Impact Icon" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Genshin Impact</h3>
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">9.3 / 10 • Action RPG</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Cross-platform open-world elemental RPG across the seven nations of Teyvat.</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-secondary font-label text-label-sm" data-design-text-token="label-sm">Android</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-primary font-label text-label-sm" data-design-text-token="label-sm">iOS</span>
+            </div>
+          </article>
+
+          <!-- Mobile Card 3: PUBG Battlegrounds -->
+          <article onclick="openGameModal(&#39;pubg-battlegrounds&#39;)" role="button" tabindex="0" class="kd-glow-primary cursor-pointer rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low/80 backdrop-blur-md p-gutter-md flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative h-36 rounded overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-3I1zfnMnRvXWVC2gumu6xXty9Q04lm8yViFIwBZTv-Fl9zEl2HHsotwKgAVj7nhIxikKzTDTlkOg5ML7WPE8682OozYfMz9AeqJEeL03LCpuX-3pTuVVY2Zr1-j5e4ntmTKOMGRLM6KbdI0zcLHek9YmWaNI1q49wQvIERunwCV_QiUQlkBGvT9_B-IwAwZrKLAgZ_iWwo7hKiVSKypACSJHLQHQGlIeNw9x9OiFK9Y" alt="PUBG Mobile" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-12 h-12 rounded-md overflow-hidden border border-dark-outline-variant shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-3I1zfnMnRvXWVC2gumu6xXty9Q04lm8yViFIwBZTv-Fl9zEl2HHsotwKgAVj7nhIxikKzTDTlkOg5ML7WPE8682OozYfMz9AeqJEeL03LCpuX-3pTuVVY2Zr1-j5e4ntmTKOMGRLM6KbdI0zcLHek9YmWaNI1q49wQvIERunwCV_QiUQlkBGvT9_B-IwAwZrKLAgZ_iWwo7hKiVSKypACSJHLQHQGlIeNw9x9OiFK9Y" alt="PUBG Icon" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">PUBG Mobile</h3>
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">9.0 / 10 • Battle Royale</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Classic 100-player tactical drops, realistic ballistics, and 120fps mobile arenas.</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-secondary font-label text-label-sm" data-design-text-token="label-sm">Android</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-primary font-label text-label-sm" data-design-text-token="label-sm">iOS</span>
+            </div>
+          </article>
+
+          <!-- Mobile Card 4: Roblox -->
+          <article onclick="openGameModal(&#39;roblox&#39;)" role="button" tabindex="0" class="kd-glow-primary cursor-pointer rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low/80 backdrop-blur-md p-gutter-md flex flex-col justify-between gap-gutter-md transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="relative h-36 rounded overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDG9ZC1d9681nW6KL7xe3XKLYHzDHJDPBak1rLu0NahR5D4o2-7xtmMhHYPnQc9mb-qRH7IlTYFHnuCEcBIqm7HqWxx-7ynrOtMCpYhNTgm-mLNUbyBfEaj8Pbtr7-NHoMSCkobk5TvoEPOrh8PbKlkelBubNPfPXgtqZfnc68lIcS__6tvfRZ7EFnRdYRuckvMJyjN4rq9UHvWKuCmzakknRK5jDwi_VJo9ABGNedLg3_oAf4" alt="Roblox Mobile" class="w-full h-full object-cover">
+              </div>
+              <div class="flex items-start gap-gutter-md">
+                <div class="w-12 h-12 rounded-md overflow-hidden border border-dark-outline-variant shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDG9ZC1d9681nW6KL7xe3XKLYHzDHJDPBak1rLu0NahR5D4o2-7xtmMhHYPnQc9mb-qRH7IlTYFHnuCEcBIqm7HqWxx-7ynrOtMCpYhNTgm-mLNUbyBfEaj8Pbtr7-NHoMSCkobk5TvoEPOrh8PbKlkelBubNPfPXgtqZfnc68lIcS__6tvfRZ7EFnRdYRuckvMJyjN4rq9UHvWKuCmzakknRK5jDwi_VJo9ABGNedLg3_oAf4" alt="Roblox Icon" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Roblox</h3>
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">8.8 / 10 • Adventure</span>
+                </div>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Millions of community-built 3D worlds, tycoons, and multiplayer challenges on the go.</p>
+            </div>
+            <div class="flex items-center gap-gutter-xs pt-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-secondary font-label text-label-sm" data-design-text-token="label-sm">Android</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-highest text-dark-primary font-label text-label-sm" data-design-text-token="label-sm">iOS</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- GAMING NEWS SECTION -->
+      <section id="news" class="bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant py-section">
+        <div class="max-w-[1360px] mx-auto px-gutter-md md:px-page-margin">
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="display-md">Gaming News</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Latest esports finals, hardware breakthroughs, and studio announcements.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container overflow-hidden flex flex-col">
+              <div class="h-48 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-zkkxY20pZIvKAC0Puu0hle_arM4wD14ajF9pcChqxkv787gnQ-1SOW-5t4qnw8jagAWAAupgnJ1Dts8L2-khtDIrlBglI38_h-igGuIqN-3fxC7LoXmJCUI88kO-apH0Fm-IJOVFbhu2XROYqBCXNH54_ojh73CuM5AVcyLy0WsvXcyZakvXN84W-fKFLmxMHu7ey_eicZm3hZzpLqDhh32F0PlUU45bOn00zTt1TzvKYNnLgAm9Qi2dpC_ExxVGDQ" alt="Global Esports Championship Finals" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-tertiary tabular-nums" data-design-text-token="label-sm">DEC 07, 2026 • ESPORTS</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="title-lg">2026 Global Championship Sets Concurrent Viewership Record</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Over 4.2 million concurrent fans tuned in for the Seoul grand finals as tactical shooters dominated international arena play.
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container overflow-hidden flex flex-col">
+              <div class="h-48 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBovcvyxonzMa2yvSyRUpZo4OpySdBRK8GmvUoxKVhx226zY8vzw6O6bCziEQtHjvAyJXZjzrIdrr5_FftrrtUI-X3VNomLQs0egjVxKbBDuHpfmcYOE5nVpCd7vBbYIS9ArK8okuSmZrE2-45gkfdF3_ghx1qrwnShQ-MKLjcJLpUQlkN-R0uy6Jf8TGQDJJ3TeNA_qRoFIXLTHJHFWalfPqKGQRYJBxofe7GGt7fmWPk4zzrGzXj9KA" alt="Next-Gen PC Graphics Hardware" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">DEC 05, 2026 • HARDWARE</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="title-lg">Next-Gen GPUs Target 4K 240Hz Path Tracing Without Compromise</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  New neural frame generation benchmarks reveal massive frame-time stability gains in open-world PC blockbusters.
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container overflow-hidden flex flex-col">
+              <div class="h-48 overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAuX3rWNS9zMbB76RcYuTmLvf1JvG6NfHWWTrFV6w4t4rg_2Ppwqx5_3r6HRtNOD9HsdTUUM6VmQGTDJH0YzJVxernOrp10tclfOysvcu8Tx6kFwX6GDxNaNy-lYlS0FEr6uhqTEwAjcWo9N5cNm7sSLwy80oBvW7yjC_eWTyWkmiLwIJ-yVqRwr8Ts9G0NxO59iA9HZCZuCrV75lXa-x3OKqmU8mo65eUksL99-URtzfws0sG92Sf6HpwS" alt="Open World RPG Expansion" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">DEC 02, 2026 • RELEASES</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="title-lg">Winter Showcase Unveils Three Massive Open-World RPG Expansions</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Cross-save progression and seamless co-op raids headline the biggest fantasy and sci-fi updates arriving early next year.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT US SECTION -->
+      <section id="about-us" class="max-w-[1360px] w-full mx-auto px-gutter-md md:px-page-margin py-section">
+        <div class="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">ABOUT KD GAMING</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="headline-lg">Built for Players Across Every Platform</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              KD GAMING curates verified ratings, hardware requirements, and editorial coverage for the world’s most played PC, Mobile, PlayStation, and Xbox titles—delivering Steam-grade data depth with a sleek, distraction-free interface.
+            </p>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+            <div class="rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile text-dark-primary tabular-nums" data-design-text-token="display-md-mobile">12+</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Flagship Titles</span>
+            </div>
+            <div class="rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile text-dark-secondary tabular-nums" data-design-text-token="display-md-mobile">4</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Major Platforms</span>
+            </div>
+            <div class="rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile text-dark-tertiary tabular-nums" data-design-text-token="display-md-mobile">10</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Core Genres</span>
+            </div>
+            <div class="rounded-md border border-dark-outline-variant bg-dark-surface-container p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-display text-display-md-mobile text-dark-on-surface tabular-nums" data-design-text-token="display-md-mobile">24/7</span>
+              <span class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">News Desk</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low">
+      <div class="max-w-[1360px] mx-auto px-gutter-md md:px-page-margin py-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-dark-outline-variant">
+          <!-- Brand & About -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <a href="#home" class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-dark-primary-container text-dark-on-primary-container">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M4 6L10 12L4 18M12 6H20L15 12L20 18H12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">KD GAMING</span>
+            </a>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              International gaming database and editorial hub covering PC, Mobile, PlayStation, and Xbox blockbusters.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Quick Links</h3>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <a href="#home" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">Home</a>
+              <a href="#popular-games" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">Popular Games</a>
+              <a href="#pc-games" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">PC Games</a>
+              <a href="#mobile-games" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">Mobile Games</a>
+              <a href="#news" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">News</a>
+              <a href="#about-us" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-secondary" data-design-text-token="body-md">About Us</a>
+            </div>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Connect</h3>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#discord" aria-label="Discord" class="w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container flex items-center justify-center text-dark-on-surface-variant hover:text-dark-primary hover:border-dark-primary transition-colors duration-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028z"></path></svg>
+              </a>
+              <a href="#youtube" aria-label="YouTube" class="w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container flex items-center justify-center text-dark-on-surface-variant hover:text-dark-tertiary hover:border-dark-tertiary transition-colors duration-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+              </a>
+              <a href="#x" aria-label="X" class="w-10 h-10 rounded-full border border-dark-outline-variant bg-dark-surface-container flex items-center justify-center text-dark-on-surface-variant hover:text-dark-secondary hover:border-dark-secondary transition-colors duration-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">© 2026 KD GAMING. All Rights Reserved.</p>
+          <p class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">PC • MOBILE • PLAYSTATION • XBOX</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- GAME DETAILS MODAL -->
+  <!-- COMPONENT: modal-standard -->
+  <dialog id="game-details-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-game-title" aria-describedby="modal-game-desc" class="rounded-lg border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface p-0 max-w-3xl w-full backdrop:bg-dark-scrim/80 overflow-hidden">
+    <div class="relative h-56 sm:h-64 overflow-hidden">
+      <img id="modal-game-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBDts0fGxOGVPZsw46Q6fNCNpoU3A13Lo8LVBD77LSRO85gXU3uQ8S1ZRHA_kzykrTuqTLlE2tlayQRDxtScC-mRb_EOv7Em8Vf4oJJmakclHeCAHPDhqCb233c2JGbtltqhlnpbVf43cgEOY4uAc2XYB-81f_wBaU_yzmG3nPqNeXRBQmsKynXS4kM1gOofJVsYAotQnbKsJ-X0pSih4-QCATVKKkfLUZdidDAm1tX_xYSfswVPTYU" alt class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-dark-surface-container via-dark-surface-container/50 to-transparent"></div>
+      <button id="modal-close-btn" type="button" aria-label="Close dialog" class="absolute top-gutter-md right-gutter-md inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container/90 border border-dark-outline-variant text-dark-on-surface hover:border-dark-secondary-container">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+      <div class="absolute bottom-gutter-md left-gutter-lg right-gutter-lg flex flex-wrap items-end justify-between gap-gutter-sm">
+        <div>
+          <span id="modal-game-genre" class="font-label text-label-sm text-dark-secondary" data-design-text-token="label-sm">RPG • Open World</span>
+          <h2 id="modal-game-title" class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">Cyberpunk 2077</h2>
+        </div>
+        <span id="modal-game-rating" class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">9.4 / 10</span>
+      </div>
+    </div>
+
+    <div class="p-gutter-lg flex flex-col gap-gutter-lg max-h-[665px] overflow-y-auto" data-stitch-vh="max-h-[665px]===max-h-[65vh]">
+      <p id="modal-game-desc" class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg"></p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container-low p-gutter-md">
+        <div>
+          <span class="block font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Release Date</span>
+          <span id="modal-game-release" class="font-headline text-title-md text-dark-on-surface tabular-nums" data-design-text-token="title-md"></span>
+        </div>
+        <div>
+          <span class="block font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Developer</span>
+          <span id="modal-game-dev" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md"></span>
+        </div>
+        <div>
+          <span class="block font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Publisher</span>
+          <span id="modal-game-pub" class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md"></span>
+        </div>
+        <div>
+          <span class="block font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Platforms</span>
+          <span id="modal-game-platforms" class="font-headline text-title-md text-dark-secondary" data-design-text-token="title-md"></span>
+        </div>
+      </div>
+
+      <div class="rounded-md border border-dark-outline-variant bg-dark-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-title-md text-dark-on-surface flex items-center gap-gutter-xs" data-design-text-token="title-md">
+          <span class="material-symbols-outlined text-dark-secondary text-title-md" aria-hidden="true">memory</span>
+          PC System Requirements
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div>
+            <span class="block font-label text-label-sm text-dark-primary mb-gutter-xs" data-design-text-token="label-sm">MINIMUM</span>
+            <p id="modal-sys-min" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md"></p>
+          </div>
+          <div>
+            <span class="block font-label text-label-sm text-dark-secondary mb-gutter-xs" data-design-text-token="label-sm">RECOMMENDED</span>
+            <p id="modal-sys-rec" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md"></p>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+        <button id="modal-close-footer-btn" type="button" class="px-gutter-lg py-gutter-sm rounded border border-dark-outline-variant text-dark-on-surface font-headline text-label-lg">
+          <span data-design-text-token="label-lg">Close</span>
+        </button>
+        <a id="modal-official-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-dark-primary-container text-dark-on-primary-container font-headline text-label-lg">
+          <span data-design-text-token="label-lg">Official Website</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        </a>
+      </footer>
+    </div>
+  </dialog>
+
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <!-- COMPONENT: modal-drawer -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="modal-drawer-title" class="rounded-md border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface p-gutter-lg w-80 max-w-full backdrop:bg-dark-scrim/80">
+    <header class="flex items-center justify-between mb-gutter-lg">
+      <h2 id="modal-drawer-title" class="font-headline text-title-lg" data-design-text-token="title-lg">KD GAMING</h2>
+      <button id="mobile-menu-close" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface">
+        <span class="material-symbols-outlined text-title-md">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-gutter-sm">
+      <a href="#home" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">Home</a>
+      <a href="#popular-games" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">Popular Games</a>
+      <a href="#pc-games" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">PC Games</a>
+      <a href="#mobile-games" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">Mobile Games</a>
+      <a href="#news" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">News</a>
+      <a href="#about-us" class="mobile-nav-link px-gutter-md py-gutter-sm rounded hover:bg-dark-surface-container-high font-headline text-title-md" data-design-text-token="title-md">About Us</a>
+    </nav>
+  </dialog>
+
+  <script data-stitch-original-script="2819a4af4fc35755===../../images/game_gta_v.jpg|||f20471f09c00a604===../../images/game_minecraft.jpg|||3a7b55885c7bcd2f===../../images/game_free_fire.jpg|||86b2475887850fdd===../../images/game_pubg.jpg|||b33eccee8dce7b61===../../images/game_cod_warzone.jpg|||29021287b7f73a29===../../images/game_fortnite.jpg|||92c7db1bac76bf89===../../images/game_valorant.jpg|||a2d88fe01f6bb7f2===../../images/game_roblox.jpg|||9029ef63704ebe36===../../images/game_fc_26.jpg|||44a62f0477cefbec===../../images/game_genshin.jpg|||99abaacc1ecee5d3===../../images/game_cyberpunk.jpg|||f1c29f0ecbcc95be===../../images/game_rdr2.jpg">
+    const GAMES = [
+      {
+        id: 'gta-v',
+        title: 'GTA V',
+        genre: 'Open World • Action',
+        categories: ['Action', 'Open World', 'Adventure', 'Racing'],
+        rating: '9.7',
+        year: '2013',
+        releaseDate: 'Sep 17, 2013',
+        developer: 'Rockstar North',
+        publisher: 'Rockstar Games',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCVl_Pus3QV6FNMkmETA0Zhpfsmxf8_YnYbQ-M5CSJCsdXQd-eHqFdg1nUJQpBYzIF3vp6WOQY0M5DNv2VOmXLdtTUZSBkTFAjzYL2OR-OYPcIIhuB_yaOaXD1GVDquRtWnG9wes4J_39wXxp3Vn--q5GOyfO9HMwN54hxfKA1XYkxEJgRMUdgd7munsrsxrdQNVvxQZtymo44N0GcGCh5yNxZindZLySqFeTwzxxtyMmodqg',
+        description: 'Explore the sprawling sun-soaked metropolis of Los Santos and Blaine County across three interwoven criminal protagonists and GTA Online.',
+        sysMin: 'OS: Windows 10 64-bit | CPU: Core i5-3470 | RAM: 8 GB | GPU: GTX 660 2GB | Storage: 110 GB',
+        sysRec: 'OS: Windows 11 64-bit | CPU: Core i7-8700 | RAM: 16 GB | GPU: RTX 2060 6GB | Storage: 110 GB SSD',
+        url: 'https://www.rockstargames.com/gta-v'
+      },
+      {
+        id: 'minecraft',
+        title: 'Minecraft',
+        genre: 'Adventure • Strategy',
+        categories: ['Adventure', 'Open World', 'Strategy'],
+        rating: '9.5',
+        year: '2011',
+        releaseDate: 'Nov 18, 2011',
+        developer: 'Mojang Studios',
+        publisher: 'Xbox Game Studios',
+        platforms: 'PC, Mobile, PS5, Xbox',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBFeKBi52uk4RSMSGMR0L1WEJQ7h5sI1dnIA6o7Y576x7iLYmt70gXPy7fe8zTKJDY8iEhDl3ug7a_pa4lyuR_siBagTq2WcUG5LTNZSBFaY6Jd8Zteg63CJyWIvR6-5YEtMs99b8Cz7BBtWNh0oJPkHSA73W_itfaNZH1vHZE3fWi7KPkbF-hHgj7BxLXJy_13EP9gl7IWBIRk_16aSu_HJ8ADZIoSkJkLmNu82A_LlmX3usTgsxr_',
+        description: 'Build, mine, and survive in infinite procedurally generated voxel worlds with cross-platform multiplayer and endless community mods.',
+        sysMin: 'OS: Windows 10 | CPU: Core i3-3210 | RAM: 4 GB | GPU: Intel HD 4000 | Storage: 4 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i5-4690 | RAM: 8 GB | GPU: GeForce 700 Series | Storage: 8 GB SSD',
+        url: 'https://www.minecraft.net'
+      },
+      {
+        id: 'free-fire',
+        title: 'Free Fire',
+        genre: 'Battle Royale • Shooting',
+        categories: ['Battle Royale', 'Shooting', 'Action'],
+        rating: '8.6',
+        year: '2017',
+        releaseDate: 'Dec 04, 2017',
+        developer: '111 Dots Studio',
+        publisher: 'Garena',
+        platforms: 'Android, iOS',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCjISg43IkMP_w-xCpCULn1U6Zh55mFmyavGQAhu6NEdMTCHRxFjb3S1jGdAoH-faNyhPpkxbIXPajlW9eKZdUL3mOaH9Wi0GkalNtZ6UmM2yZkaDbZEH7LDXE-LCTDOEDlEab8zUt4KfAvhLE_bFSvRJ1DRV5afycBmPAGbqNVcUF3iPzspYtyrWpkuDmMi8JJxcx58RF3l7JOMuh4HxqxKsedlWuCB2qK3HQeIdaypRQAy6xig8Bf',
+        description: 'Drop onto a remote island with 49 other players in fast-paced 10-minute survival matches packed with unique character skills.',
+        sysMin: 'Android 5.0+ / iOS 11+ | 2 GB RAM | 1.5 GB Storage (Playable via PC Emulator)',
+        sysRec: 'Android 11+ / iOS 15+ | 4 GB RAM | 4 GB Storage | 60fps High Graphics',
+        url: 'https://ff.garena.com'
+      },
+      {
+        id: 'pubg-battlegrounds',
+        title: 'PUBG Battlegrounds',
+        genre: 'Battle Royale • Shooting',
+        categories: ['Battle Royale', 'Shooting', 'Action'],
+        rating: '9.0',
+        year: '2017',
+        releaseDate: 'Dec 20, 2017',
+        developer: 'PUBG Studios',
+        publisher: 'Krafton',
+        platforms: 'PC, Mobile, PS5, Xbox',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB-3I1zfnMnRvXWVC2gumu6xXty9Q04lm8yViFIwBZTv-Fl9zEl2HHsotwKgAVj7nhIxikKzTDTlkOg5ML7WPE8682OozYfMz9AeqJEeL03LCpuX-3pTuVVY2Zr1-j5e4ntmTKOMGRLM6KbdI0zcLHek9YmWaNI1q49wQvIERunwCV_QiUQlkBGvT9_B-IwAwZrKLAgZ_iWwo7hKiVSKypACSJHLQHQGlIeNw9x9OiFK9Y',
+        description: 'The pioneering tactical battle royale featuring realistic ballistics, vehicle combat, and high-tension 100-player survival drops.',
+        sysMin: 'OS: Windows 10 | CPU: Core i5-4430 | RAM: 8 GB | GPU: GTX 960 2GB | Storage: 40 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i5-6600K | RAM: 16 GB | GPU: GTX 1060 3GB | Storage: 40 GB SSD',
+        url: 'https://pubg.com'
+      },
+      {
+        id: 'cod-warzone',
+        title: 'Call of Duty Warzone',
+        genre: 'Shooting • Battle Royale',
+        categories: ['Shooting', 'Battle Royale', 'Action'],
+        rating: '9.1',
+        year: '2020',
+        releaseDate: 'Mar 10, 2020',
+        developer: 'Raven Software',
+        publisher: 'Activision',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAWoUrtg8UjlShk5q9XRyfSjtD1S4UZLtDOzC9yT04he2gmO3lOgOokMpixOHHN4YUyPEC1jXinPjUFE0OyIbXOvWjcNXuHnfe4polPG8nNJOjLqvyV7Q5J1uL-PCnlQaG_CI10QsQ1DrgBzECk2RlVNohwnWKTBj1XHCQKRF4S0GUgDrpO9MNfMjnsAavnnGFSZzVL-axDNVejMJCJvjpTwiqXLHSDX-2hsKXtfCD38juZy5Rdj7lE-ds',
+        description: 'Massive free-to-play combat arena combining Call of Duty gunplay, tactical contracts, and high-octane Resurgence drops.',
+        sysMin: 'OS: Windows 10 | CPU: Core i3-6100 | RAM: 8 GB | GPU: GTX 960 | Storage: 125 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i7-8700K | RAM: 16 GB | GPU: RTX 3060 Ti | Storage: 125 GB SSD',
+        url: 'https://www.callofduty.com/warzone'
+      },
+      {
+        id: 'fortnite',
+        title: 'Fortnite',
+        genre: 'Battle Royale • Action',
+        categories: ['Battle Royale', 'Action', 'Shooting'],
+        rating: '9.2',
+        year: '2017',
+        releaseDate: 'Jul 25, 2017',
+        developer: 'Epic Games',
+        publisher: 'Epic Games',
+        platforms: 'PC, Mobile, PS5, Xbox',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDbKmnwalRjZtn8n0LCC-MalC0cweBuWac3fBdTOeg96WMv_TolOpDedFZbOoNNql9AcnktGeeKO99Uf-TDsba474oq4FPZGMi3xNbuzN3d53WU1ANTps3VgjcUeXydEpHnKiLwb8y0M6b6nbdFbMrJsk6X5TPEC3AK1jaEwhtL2evltTM5f8aA3CTw4w3KWVDvK4osjuewA0CdP2OurubQkfad2Uir4lpm30bS0X822EacYA5IIw',
+        description: 'Ever-evolving multiplayer universe featuring Zero Build, Battle Royale, LEGO worlds, and live global crossover events.',
+        sysMin: 'OS: Windows 10 | CPU: Core i3-3225 | RAM: 8 GB | GPU: Intel HD 4000 | Storage: 35 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i5-7300U | RAM: 16 GB | GPU: GTX 960 | Storage: 35 GB SSD',
+        url: 'https://www.fortnite.com'
+      },
+      {
+        id: 'valorant',
+        title: 'Valorant',
+        genre: 'Shooting • Strategy',
+        categories: ['Shooting', 'Strategy', 'Action'],
+        rating: '9.4',
+        year: '2020',
+        releaseDate: 'Jun 02, 2020',
+        developer: 'Riot Games',
+        publisher: 'Riot Games',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDF1vRMwmWgshk473e4jGX4cQ3F6uj4rowWhwZUQ-rcnWcrHz4xGD6dhM-yyat1DLN4s7QnKhEO31M_0_7E7dDdXoXfJHwNsq2GUygZkL75P5YR2S5ZXkx2aFItWpYL7OCE9kjSKxA-bikhCrdsXIqjAeh_ShfK6WaKAbx2Cyay6xragqL69Aep1Cmf-9gAH2oOA2Aivxt18fUzQ2RnOPrC2Ez-Q_ogbkdjRI4imHCs_UNXBHRVrw',
+        description: 'Blend your style and experience on a global, competitive 5v5 stage pairing precise gunplay with unique tactical agent abilities.',
+        sysMin: 'OS: Windows 10 | CPU: Core 2 Duo E8400 | RAM: 4 GB | GPU: Intel HD 4000 | Storage: 25 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i5-9400F | RAM: 8 GB | GPU: GTX 1050 Ti | Storage: 25 GB SSD',
+        url: 'https://playvalorant.com'
+      },
+      {
+        id: 'roblox',
+        title: 'Roblox',
+        genre: 'Adventure • Open World',
+        categories: ['Adventure', 'Open World', 'Racing'],
+        rating: '8.8',
+        year: '2006',
+        releaseDate: 'Sep 01, 2006',
+        developer: 'Roblox Corporation',
+        publisher: 'Roblox Corporation',
+        platforms: 'PC, Mobile, PS5, Xbox',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDG9ZC1d9681nW6KL7xe3XKLYHzDHJDPBak1rLu0NahR5D4o2-7xtmMhHYPnQc9mb-qRH7IlTYFHnuCEcBIqm7HqWxx-7ynrOtMCpYhNTgm-mLNUbyBfEaj8Pbtr7-NHoMSCkobk5TvoEPOrh8PbKlkelBubNPfPXgtqZfnc68lIcS__6tvfRZ7EFnRdYRuckvMJyjN4rq9UHvWKuCmzakknRK5jDwi_VJo9ABGNedLg3_oAf4',
+        description: 'The ultimate virtual universe that lets you create, share experiences with friends, and play millions of user-made games.',
+        sysMin: 'OS: Windows 10 | CPU: 1.6 GHz Dual-Core | RAM: 4 GB | GPU: DirectX 10 | Storage: 2 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i5 | RAM: 8 GB | GPU: GTX 1050 | Storage: 4 GB SSD',
+        url: 'https://www.roblox.com'
+      },
+      {
+        id: 'ea-sports-fc-26',
+        title: 'EA SPORTS FC 26',
+        genre: 'Sports • Strategy',
+        categories: ['Sports', 'Strategy'],
+        rating: '9.0',
+        year: '2025',
+        releaseDate: 'Sep 26, 2025',
+        developer: 'EA Vancouver',
+        publisher: 'Electronic Arts',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrClbAM7fup068i78JeWCyhMOg3zUvtCSkn2RRgtiPUcKoINqChqH631BsAw2fBF-bsYHRST0tLvj2l9EZru0oceNg2AvTbx_nBbD_iwIDKXRAjjHfqzarpF7kNUUI71IXNjFwogE4UPktU5LhpMzBW_UoEigp4pQP07ds67--Gojw9eyiREipJdFVuPpMW3AvCt1UQCuEt5GWVBpJ-mHydMtL_xJgQXpcr9COZWtEqQBhcWsQ',
+        description: 'Next-generation HyperMotionV football realism featuring Ultimate Team, Career Mode, and 19,000+ licensed players worldwide.',
+        sysMin: 'OS: Windows 10 | CPU: Core i5-6600K | RAM: 8 GB | GPU: GTX 1050 Ti | Storage: 100 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i7-6700 | RAM: 12 GB | GPU: GTX 1660 | Storage: 100 GB SSD',
+        url: 'https://www.ea.com/games/ea-sports-fc'
+      },
+      {
+        id: 'genshin-impact',
+        title: 'Genshin Impact',
+        genre: 'RPG • Open World',
+        categories: ['RPG', 'Open World', 'Adventure'],
+        rating: '9.3',
+        year: '2020',
+        releaseDate: 'Sep 28, 2020',
+        developer: 'HoYoverse',
+        publisher: 'HoYoverse',
+        platforms: 'PC, Mobile, PS5, Xbox',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBW6ZkfMnO5NDSv_dP5G24_zcvCXmS-gGSCq5Ul_B2GBGpm8nqJIF0nRcxrlEsyFHvB2UJuSeTFSF6D4r54OP3gwBlKlcZ_Hg8dSN3UPL2rcyj8fyz-giiL4GyIdASzUxW-01_PCxz8dioENTQeSYOiCdOQGBN58rjUUYUN2C3HqiFSM3HDzOpdvNzEyc9TUJC_3z6krQKbTCF05TkJFRM72uK7AHEeEe1HgeIsclglhqeRJM6s',
+        description: 'Embark on an epic fantasy journey across the elemental world of Teyvat with dynamic party-switching combat.',
+        sysMin: 'OS: Windows 10 | CPU: Core i5 | RAM: 8 GB | GPU: GT 1030 | Storage: 70 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i7 | RAM: 16 GB | GPU: GTX 1060 6GB | Storage: 70 GB SSD',
+        url: 'https://genshin.hoyoverse.com'
+      },
+      {
+        id: 'cyberpunk-2077',
+        title: 'Cyberpunk 2077',
+        genre: 'RPG • Open World',
+        categories: ['RPG', 'Open World', 'Action', 'Shooting'],
+        rating: '9.4',
+        year: '2020',
+        releaseDate: 'Dec 10, 2020',
+        developer: 'CD PROJEKT RED',
+        publisher: 'CD PROJEKT RED',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBDts0fGxOGVPZsw46Q6fNCNpoU3A13Lo8LVBD77LSRO85gXU3uQ8S1ZRHA_kzykrTuqTLlE2tlayQRDxtScC-mRb_EOv7Em8Vf4oJJmakclHeCAHPDhqCb233c2JGbtltqhlnpbVf43cgEOY4uAc2XYB-81f_wBaU_yzmG3nPqNeXRBQmsKynXS4kM1gOofJVsYAotQnbKsJ-X0pSih4-QCATVKKkfLUZdidDAm1tX_xYSfswVPTYU',
+        description: 'Become V, a cyber-enhanced mercenary outlaw wrapped up in a do-or-die fight for survival in the neon megalopolis of Night City.',
+        sysMin: 'OS: Windows 10 | CPU: Core i7-6700 | RAM: 12 GB | GPU: GTX 1060 6GB | Storage: 70 GB SSD',
+        sysRec: 'OS: Windows 11 | CPU: Core i7-12700 | RAM: 16 GB | GPU: RTX 2060 Super | Storage: 70 GB NVMe',
+        url: 'https://www.cyberpunk.net'
+      },
+      {
+        id: 'red-dead-redemption-2',
+        title: 'Red Dead Redemption 2',
+        genre: 'Open World • Action',
+        categories: ['Open World', 'Action', 'Adventure', 'Horror'],
+        rating: '9.9',
+        year: '2018',
+        releaseDate: 'Oct 26, 2018',
+        developer: 'Rockstar Games',
+        publisher: 'Rockstar Games',
+        platforms: 'PC, PS5, Xbox Series X|S',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrDx9cnuJUab-eRm3lNTGxDFloY7TDySiOkAn1F3RNz79bTkvuSsjkEsPM4QmJAFoyLnKntT00cbKMUTDcWyQElAR1lg5SyooDO6vW88TTVGowSXTrhda-SSHk-dU-hPXPOxRJAecGC0UscVyUurWBAOSWzy9Dl8aCiHkXxtV0wbCRZHbkNZJX63u0aijW3VSMhkPCfFeEGg7-ldWDVl1uRWZOJ1GHtNF1e9fNgl5pQYaXs',
+        description: 'An atmospheric epic of outlaw life at the dawn of the modern age, following Arthur Morgan and the Van der Linde gang.',
+        sysMin: 'OS: Windows 10 | CPU: Core i5-2500K | RAM: 8 GB | GPU: GTX 770 2GB | Storage: 150 GB',
+        sysRec: 'OS: Windows 11 | CPU: Core i7-4770K | RAM: 12 GB | GPU: GTX 1060 6GB | Storage: 150 GB SSD',
+        url: 'https://www.rockstargames.com/reddeadredemption2'
+      }
+    ];
+
+    let activeCategory = 'All';
+    let searchQuery = '';
+
+    const trendingGrid = document.getElementById('trending-grid');
+    const emptyState = document.getElementById('empty-search-state');
+    const resultsCounter = document.getElementById('results-counter');
+    const searchInput = document.getElementById('game-search-input');
+
+    function renderGames() {
+      const filtered = GAMES.filter((game) => {
+        const matchesCat = activeCategory === 'All' || game.categories.includes(activeCategory);
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          game.title.toLowerCase().includes(q) ||
+          game.genre.toLowerCase().includes(q) ||
+          game.platforms.toLowerCase().includes(q);
+        return matchesCat && matchesSearch;
+      });
+
+      resultsCounter.textContent = `Showing ${filtered.length} ${filtered.length === 1 ? 'Game' : 'Games'}`;
+
+      if (filtered.length === 0) {
+        trendingGrid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      trendingGrid.innerHTML = filtered.map((game) => `
+        <!-- COMPONENT: card-interactive -->
+        <article
+          role="button"
+          tabindex="0"
+          onclick="openGameModal('${game.id}')"
+          onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openGameModal('${game.id}');}"
+          data-component-id="card-interactive"
+          data-component-type="card"
+          data-component-variant="interactive"
+          class="kd-glow-primary group rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low/85 backdrop-blur-md overflow-hidden flex flex-col cursor-pointer transition-transform duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary h-full"
+        >
+          <div class="relative h-64 overflow-hidden bg-dark-surface-container-high">
+            <img src="${game.image}" alt="${game.title} cover art" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" />
+            <div class="absolute top-gutter-sm right-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-lowest/90 backdrop-blur-md border border-dark-outline-variant flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-dark-secondary text-label-sm" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              <span class="font-label text-label-sm text-dark-on-surface tabular-nums" data-design-text-token="label-sm">${game.rating}</span>
+            </div>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">${game.title}</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">${game.genre}</p>
+            </header>
+            <div class="flex items-center justify-between pt-gutter-xs border-t border-dark-outline-variant/60">
+              <span class="font-label text-label-sm text-dark-secondary tabular-nums" data-design-text-token="label-sm">${game.year}</span>
+              <span class="font-headline text-label-lg text-dark-primary inline-flex items-center gap-gutter-xs" data-design-text-token="label-lg">
+                Details <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Category filter click handlers
+    document.querySelectorAll('.category-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.getAttribute('data-category');
+        document.querySelectorAll('.category-pill').forEach((pill) => {
+          const isSelected = pill.getAttribute('data-category') === activeCategory;
+          pill.className = isSelected
+            ? 'category-pill px-gutter-md py-gutter-sm rounded-full border border-dark-primary bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-headline text-label-lg transition-colors duration-state-change ease-state-change'
+            : 'category-pill px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface font-headline text-label-lg hover:border-dark-secondary-container transition-colors duration-state-change ease-state-change';
+        });
+        renderGames();
+      });
+    });
+
+    // Search handlers
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderGames();
+    });
+
+    document.getElementById('header-search-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('popular-games').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('reset-filters-btn').addEventListener('click', () => {
+      activeCategory = 'All';
+      searchQuery = '';
+      searchInput.value = '';
+      document.querySelector('[data-category="All"]').click();
+    });
+
+    // Game Details Modal
+    const modal = document.getElementById('game-details-modal');
+    window.openGameModal = function(gameId) {
+      const game = GAMES.find((g) => g.id === gameId);
+      if (!game) return;
+      document.getElementById('modal-game-cover').src = game.image;
+      document.getElementById('modal-game-cover').alt = `${game.title} cover`;
+      document.getElementById('modal-game-genre').textContent = game.genre;
+      document.getElementById('modal-game-title').textContent = game.title;
+      document.getElementById('modal-game-rating').textContent = `${game.rating} / 10`;
+      document.getElementById('modal-game-desc').textContent = game.description;
+      document.getElementById('modal-game-release').textContent = game.releaseDate;
+      document.getElementById('modal-game-dev').textContent = game.developer;
+      document.getElementById('modal-game-pub').textContent = game.publisher;
+      document.getElementById('modal-game-platforms').textContent = game.platforms;
+      document.getElementById('modal-sys-min').textContent = game.sysMin;
+      document.getElementById('modal-sys-rec').textContent = game.sysRec;
+      document.getElementById('modal-official-link').href = game.url;
+      modal.showModal();
+    };
+
+    document.getElementById('modal-close-btn').addEventListener('click', () => modal.close());
+    document.getElementById('modal-close-footer-btn').addEventListener('click', () => modal.close());
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.close();
+    });
+
+    // Mobile Nav Drawer
+    const drawer = document.getElementById('mobile-nav-drawer');
+    document.getElementById('mobile-menu-open').addEventListener('click', () => drawer.showModal());
+    document.getElementById('mobile-menu-close').addEventListener('click', () => drawer.close());
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => drawer.close());
+    });
+
+    renderGames();
+  </script>
+
+
+</body></html>
